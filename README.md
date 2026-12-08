@@ -2,7 +2,7 @@
 
 > Open-source legal templates and step-by-step instructions to form a U.S. company that an **AI agent** can operate day-to-day, while a human owner keeps control and limited-liability protection. Maintained by [General Legal](https://general.legal).
 >
-> 📖 **New here? Read the companion guide first:** [How to form a company your AI agent can run](https://general.legal/blog/how-to-form-a-company-your-ai-agent-can-run). It walks through the law, the entity choice, the filing steps, and the costs that this repository puts into practice.
+> 📖 **New here? Read the companion guide first:** [How to form a company your AI agent can run](https://general.legal/blog/how-to-form-a-company-your-ai-agent-can-run?utm_source=github&utm_medium=repo&utm_campaign=agent-operated-company). It walks through the law, the entity choice, and the filing steps and costs behind what this repository provides.
 
 ## Why form a company around an agent?
 
