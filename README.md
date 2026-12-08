@@ -6,7 +6,7 @@
 
 ## Why form a company around an agent?
 
-If your AI agent is signing up for services, buying things, or making deals, someone is legally on the hook for what it does. Without a company, that person is you. Incorporating creates a separate legal person: **the company, not you personally, signs the contracts and owes the debts.** It also gives the agent's business a stable home for its bank account, tax ID, and records.
+If your AI agent is signing up for services, buying things, or making deals, someone is legally on the hook for what it does. Without a company, that person is you. Forming a company creates a separate legal person: **the company, not you personally, signs the contracts and owes the debts.** It also gives the agent's business a stable home for its bank account, tax ID, and records.
 
 A company does not take the human out of the picture. The point is to give the agent a proper legal container to work in, while a human stays responsible for it.
 
