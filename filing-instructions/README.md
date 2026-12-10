@@ -2,6 +2,8 @@
 
 A plain-English checklist. The standard case is DIY-able; you can also consult a General Legal attorney if you need help ($500 for a standard single-class LLC or C-corp; you also pay the state fee + registered agent).
 
+For the reasoning behind each step (why an LLC versus a C-corp, what the law allows an agent to do, what each step costs), see the companion guide: [How to form a company your AI agent can run](https://general.legal/blog/how-to-form-a-company-your-ai-agent-can-run?utm_source=github&utm_medium=repo&utm_campaign=agent-operated-company).
+
 ## Step 0 — Choose your entity
 - **LLC** — simplest, pass-through tax; the usual default if you are not raising venture capital.
 - **C-corporation** — choose if you plan to raise venture money or grant stock options (and for the QSBS / IRC 1202 tax break, which only C-corps get).

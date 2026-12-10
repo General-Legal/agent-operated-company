@@ -1,6 +1,24 @@
 # Agent-Operated Company — Free Incorporation Templates
 
 > Open-source legal templates and step-by-step instructions to form a U.S. company that an **AI agent** can operate day-to-day, while a human owner keeps control and limited-liability protection. Maintained by [General Legal](https://general.legal).
+>
+> 📖 **New here? Read the companion guide first:** [How to form a company your AI agent can run](https://general.legal/blog/how-to-form-a-company-your-ai-agent-can-run?utm_source=github&utm_medium=repo&utm_campaign=agent-operated-company). It walks through the law, the entity choice, and the filing steps and costs behind what this repository provides.
+
+## Why form a company around an agent?
+
+If your AI agent is signing up for services, buying things, or making deals, someone is legally on the hook for what it does. Without a company, that person is you. Forming a company creates a separate legal person: **the company, not you personally, signs the contracts and owes the debts.** It also gives the agent's business a stable home for its bank account, tax ID, and records.
+
+A company does not take the human out of the picture. The point is to give the agent a proper legal container to work in, while a human stays responsible for it.
+
+## What the law allows (and what it doesn't)
+
+Current law accommodates an agent-operated company, within three rules:
+
+1. **An AI agent cannot be a director.** Every director of a Delaware corporation must be a human being (DGCL § 141(b)). The templates put a human board or manager in charge and delegate day-to-day operations to the agent.
+2. **The agent is a tool, not a person.** The law treats an AI agent as a tool, not a person: when the agent acts within the authority the company gives it, the company is bound by what it does. That is why the AI Governance Policy ([LLC](templates/ai-governance-policy-llc.md) / [C-corp](templates/ai-governance-policy-ccorp.md)) matters. It sets out what the agent may do on the company's behalf, what limits apply, and how the humans oversee it.
+3. **The agent can transact for the company.** The Uniform Electronic Transactions Act (adopted in 49 states and D.C.; New York has its own similar statute) and the federal E-SIGN Act recognize contracts formed by "electronic agents." This lets the agent bind the company to agreements.
+
+The [guide](https://general.legal/blog/how-to-form-a-company-your-ai-agent-can-run?utm_source=github&utm_medium=repo&utm_campaign=agent-operated-company) covers each rule in more detail, along with enforceability across states, regulated industries, and cross-border issues.
 
 ## What this is
 
